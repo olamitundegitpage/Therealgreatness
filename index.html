@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Real Greatness</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://unpkg.com/ionicons@4.5.10-0/dist/css/ionicons.min.css">
+    <style>
+        .dropdown {
+            display: none;
+            position: absolute;
+            background-color: white;
+            min-width: 200px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+        }
+        li:hover .dropdown {
+            display: block;
+        }
+        .dropdown li {
+            padding: 12px 16px;
+            display: block;
+        }
+        .dropdown li a {
+            color: black;
+        }
+        .dropdown li:hover {
+            background-color: #f1f1f1;
+        }
+        .slide-bar {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 250px;
+            height: 100%;
+            background-color: white;
+            z-index: 1000;
+            padding: 20px;
+            box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+        }
+        .main-item {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .product-item {
+            position: relative;
+            height: 300px;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 15px;
+            color: white;
+            overflow: hidden;
+        }
+        .product-info {
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 10px;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+        .product-item:hover .product-info {
+            transform: translateY(0);
+        }
+        @media (max-width: 768px) {
+            .scontain {
+                display: none;
+            }
+            .first-img {
+                justify-content: space-between;
+            }
+        }
+        @media (min-width: 769px) {
+            .first-img svg {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <header class="w-full bg-black text-white">
+        <div class="first-img flex items-center justify-between py-4 px-4 md:px-0">
+            <img class="h-[70px] md:ml-[50px]" src="download (6).png" alt="Logo">
+            
+            <div onclick="show()" class="md:hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24" style="fill: rgb(253, 251, 251);"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"></path></svg>
+            </div>
+        </div>
+
+        <div class="scontain hidden md:block">
+            <ul class="flex justify-center space-x-6 py-4">
+                <li class="Tees"><a class="text-red-500" href="index.html">HOME</a></li>
+                <li class="Hats"><a class="hover:text-gray-300" href="tees.html">GREATNESS MERCH</a></li>
+                <li class="Hoodies"><a class="hover:text-gray-300" href="Hoodies.html">APPAREL</a></li>
+                <li class="Accessories"><a class="hover:text-gray-300" href="Accessories.html">WALLPAPER</a></li>
+                <li class="Music"><a class="hover:text-gray-300" href="music.html">MUSIC</a></li>
+                <li class="about"><a class="hover:text-gray-300" href="about.html">ABOUT THE MOVEMENT</a></li>
+                <li class="cart"><a class="hover:text-gray-300" href="cart.html">CART</a></li>
+                <li class="relative">
+                    <a class="hover:text-gray-300" href="#">HELP</a> 
+                    <ul class="dropdown">
+                        <li><a href="#">Order Tracking</a></li>
+                        <li><a href="#">frequently Asked Questons</a></li>
+                        <li><a href="#">contact</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy policy</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="slide-bar">
+        <ul class="space-y-4">
+            <li class="cursor-pointer text-xl" onclick="cancelside()">x</li><br>
+            <li class="Tees"><a class="text-red-500" href="index.html">HOME</a></li>
+            <li class="Hats"><a class="text-black hover:text-gray-600" href="tees.html">GREATNESS MERCH</a></li>
+            <li class="Hoodies"><a class="text-black hover:text-gray-600" href="Hoodies.html">APPAREL</a></li>
+            <li class="Accessories"><a class="text-black hover:text-gray-600" href="Accessories.html">WALLPAPER</a></li>
+            <li class="Music"><a class="text-black hover:text-gray-600" href="music.html">MUSIC</a></li>
+            <li class="about"><a class="text-black hover:text-gray-600" href="about.html">ABOUT THE MOVEMENT</a></li>
+            <li class="cart"><a class="text-black hover:text-gray-600" href="cart.html">CART</a></li>
+            <li class="relative">
+                <a class="text-black hover:text-gray-600" href="#">HELP</a> 
+                <ul class="dropdown">
+                    <li><a href="#">Order Tracking</a></li>
+                    <li><a href="#">frequently Asked Questons</a></li>
+                    <li><a href="#">contact</a></li>
+                    <li><a href="#">Return Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy policy</a></li>
+                </ul>
+            </li>
+        </ul>
+   </div>
+
+    <hr class="border-gray-300">
+    <div class="sec bg-black text-white py-2 text-center">
+        <p class="font-bold">PLEASE PLACE YOUR ORDER THROUGH THE CHAT ICON</p>
+    </div>
+
+    <div class="main-item">
+        <!-- Product 1 -->
+        <div class="product-item" style="background-image: url(GT904_WORLDWIDE-768x768.webp);">
+            <div class="product-info">
+                <div class="font-bold">$20.00 - $30.00</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">
+                    <a href="greatness.html">view product</a>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Product 2 -->
+        <div class="product-item" style="background-image: url(GT903_RANSOM-768x768.webp);">
+            <div class="product-info">
+                <div class="font-bold">$20.00 - $30.00</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+        
+        <!-- Product 3 -->
+        <div class="product-item" style="background-image: url(GT902_PRIDE-768x768.webp);">
+            <div class="product-info">
+                <div class="font-bold">$20.00 - $30.00</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+        
+        <!-- Product 4 -->
+        <div class="product-item" style="background-image: url(GT103_Black-1.webp);">
+            <div class="product-info">
+                <div class="font-bold">$20.00 - $30.00</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+        
+        <!-- Product 5 -->
+        <div class="product-item" style="background-image: url(GT-LIONFACE-768x768.webp);">
+            <div class="product-info">
+                <div class="font-bold">$20.00 - $30.00</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+        
+        <!-- Product 6 -->
+        <div class="product-item" style="background-image: url(GT-TOMORROWALWAYS-768x768.webp);">
+            <div class="product-info">
+                <div class="font-bold">$20.00 - $30.00</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+        
+        <!-- Product 7 -->
+        <div class="product-item" style="background-image: url(Unstoppable-Tee-768x768.webp);">
+            <div class="product-info">
+                <div class="font-bold">$20.00 - $30.00</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+        
+        <!-- Product 8 -->
+        <div class="product-item" style="background-image: url(Unstoppable-Tee-768x768.webp);">
+            <div class="product-info">
+                <div class="font-bold">$20.00</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+        
+        <!-- Product 9 -->
+        <div class="product-item" style="background-image: url(fueled-mug-1-768x768.webp);">
+            <div class="product-info">
+                <div class="font-bold">$25.00 - $35.00</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+        
+        <!-- Product 10 -->
+        <div class="product-item" style="background-image: url(GH102_Black-1536x1536.webp);">
+            <div class="product-info">
+                <div class="font-bold">$35.00 - $45.00</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+        
+        <!-- Product 11 -->
+        <div class="product-item" style="background-image: url(GH101_RoyalBlue-1536x1536.webp);">
+            <div class="product-info">
+                <div class="font-bold">$20.00 - $30.00</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer bg-black text-white py-8">
+        <div class="text-center">
+            <p class="page text-xl font-bold mb-4">My Official Social Media Channels</p>
+        </div>
+
+        <div class="last-con">
+            <ul class="flex flex-wrap justify-center gap-4 md:gap-8">
+                <li class="hover:text-gray-300">About The Movement</li>
+                <li class="hover:text-gray-300">Track My order</li>
+                <li class="hover:text-gray-300">FAQ</li>
+                <li class="hover:text-gray-300">Checkout</li>
+                <li class="hover:text-gray-300">Contact Us</li>
+                <li class="hover:text-gray-300">Privacy Policy</li>
+                <li class="hover:text-gray-300">Returns</li>
+                <li class="hover:text-gray-300">T.O.S</li>
+            </ul>
+        </div>
+
+        <p class="tun text-center mt-8 text-gray-400">Copyright 2024 @ - The Real Greatness</p>
+    </div>
+
+    <div class="what fixed bottom-4 right-4 z-50">
+        <a class="rounded-full" href="https://cdn.botpress.cloud/webchat/v2.2/shareable.html?configUrl=https://files.bpcontent.cloud/2025/03/13/11/20250313114824-EQ4MT2GU.json">
+            <img class="w-16 h-16" src="chat-removebg-preview.png" alt="Chat">
+        </a>
+    </div>
+
+    <script src="https://unpkg.com/ionicons@4.5.10-0/dist/ionicons.js"></script>
+    <script>
+        function show(){
+            const slideBar = document.querySelector('.slide-bar');
+            slideBar.style.display = "block";
+        }
+
+        function cancelside(){
+            const slideBar = document.querySelector('.slide-bar');
+            slideBar.style.display = "none";
+        }
+    </script>
+</body>
+</html>

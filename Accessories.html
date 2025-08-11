@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wallpaper - The Real Greatness</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .dropdown {
+            display: none;
+            position: absolute;
+            background-color: white;
+            min-width: 200px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+        }
+        li:hover .dropdown {
+            display: block;
+        }
+        .dropdown li {
+            padding: 12px 16px;
+            display: block;
+        }
+        .dropdown li a {
+            color: black;
+        }
+        .dropdown li:hover {
+            background-color: #f1f1f1;
+        }
+        .slide-bar {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 250px;
+            height: 100%;
+            background-color: white;
+            z-index: 1000;
+            padding: 20px;
+            box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+        }
+        .main-tees {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .wallpaper-item {
+            position: relative;
+            height: 300px;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 15px;
+            color: white;
+            overflow: hidden;
+        }
+        .wallpaper-info {
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 10px;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+        .wallpaper-item:hover .wallpaper-info {
+            transform: translateY(0);
+        }
+        @media (max-width: 768px) {
+            .scontain {
+                display: none;
+            }
+            .first-img {
+                justify-content: space-between;
+            }
+        }
+        @media (min-width: 769px) {
+            .first-img svg {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <header class="w-full bg-black text-white">
+        <div class="first-img flex items-center justify-between py-4 px-4 md:px-0">
+            <a href="index.html">
+                <img class="h-[70px] md:ml-[50px]" src="download (6).png" alt="Logo">
+            </a>
+            
+            <div onclick="show()" class="md:hidden cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24" style="fill: rgb(253, 251, 251);"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"></path></svg>
+            </div>
+        </div>
+
+        <div class="scontain hidden md:block">
+            <ul class="flex justify-center space-x-6 py-4">
+                <li class="tees"><a class="hover:text-gray-300" href="tees.html">HOME</a></li>
+                <li class="Hats"><a class="hover:text-gray-300" href="hats.html">GREATNESS MERCH</a></li>
+                <li class="Hoodies"><a class="hover:text-gray-300" href="Hoodies.html">APPAREL</a></li>
+                <li class="Accessories"><a class="text-red-500" href="Accessories.html">WALLPAPER</a></li>
+                <li class="Music"><a class="hover:text-gray-300" href="music.html">MUSIC</a></li>
+                <li class="about"><a class="hover:text-gray-300" href="about.html">ABOUT THE MOVEMENT</a></li>
+                <li class="cart"><a class="hover:text-gray-300" href="cart.html">CART</a></li>
+                <li class="relative">
+                    <a class="hover:text-gray-300" href="#">HELP</a> 
+                    <ul class="dropdown">
+                        <li><a href="#">Order Tracking</a></li>
+                        <li><a href="#">frequently Asked Questons</a></li>
+                        <li><a href="#">contact</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy policy</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="slide-bar">
+        <ul class="space-y-4">
+            <li class="cursor-pointer text-xl" onclick="cancelside()">x</li><br>
+            <li class="Tees"><a class="text-black hover:text-gray-600" href="index.html">HOME</a></li>
+            <li class="Hats"><a class="text-black hover:text-gray-600" href="tees.html">GREATNESS MERCH</a></li>
+            <li class="Hoodies"><a class="text-black hover:text-gray-600" href="Hoodies.html">APPAREL</a></li>
+            <li class="Accessories"><a class="text-red-500" href="Accessories.html">WALLPAPER</a></li>
+            <li class="Music"><a class="text-black hover:text-gray-600" href="music.html">MUSIC</a></li>
+            <li class="about"><a class="text-black hover:text-gray-600" href="about.html">ABOUT THE MOVEMENT</a></li>
+            <li class="cart"><a class="text-black hover:text-gray-600" href="cart.html">CART</a></li>
+            <li class="relative">
+                <a class="text-black hover:text-gray-600" href="#">HELP</a> 
+                <ul class="dropdown">
+                    <li><a href="#">Order Tracking</a></li>
+                    <li><a href="#">frequently Asked Questons</a></li>
+                    <li><a href="#">contact</a></li>
+                    <li><a href="#">Return Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy policy</a></li>
+                </ul>
+            </li>
+        </ul>
+   </div>
+
+    <hr class="border-gray-300">
+    <div class="sec bg-black text-white py-2 text-center">
+        <p class="font-bold">PLEASE PLACE YOUR ORDER THROUGH THE CHAT ICON</p>
+    </div>
+
+    <div class="main-tees">
+        <!-- Wallpaper 1 -->
+        <div class="wallpaper-item bg-gray-200" style="background-image: url(BLANKET-GREATNESS.webp)">
+            <div class="wallpaper-info">
+                <div class="font-bold">$10 - $20</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+        
+        <!-- Wallpaper 2 -->
+        <div class="wallpaper-item bg-gray-200" style="background-image: url(ice.webp)">
+            <div class="wallpaper-info">
+                <div class="font-bold">$10 - $20</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+        
+        <!-- Wallpaper 3 -->
+        <div class="wallpaper-item bg-gray-200" style="background-image: url(fueled-mug-1-768x768.webp)">
+            <div class="wallpaper-info">
+                <div class="font-bold">$10 - $20</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+        
+        <!-- Wallpaper 4 -->
+        <div class="wallpaper-item bg-gray-200" style=" background-image: url(GREATNESS-CINCH-BAG-1-scaled-1.webp);">
+            <div class="wallpaper-info">
+                <div class="font-bold">$10 - $20</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+        
+        <!-- Wallpaper 5 -->
+        <div class="wallpaper-item bg-gray-200" style="background-image: url(stickers-768x768.webp)">
+            <div class="wallpaper-info">
+                <div class="font-bold">$10 - $20</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+        
+        <!-- Wallpaper 6 -->
+        <div class="wallpaper-item bg-gray-200" style="background-image: url(GS_101_SHORTS-scaled-1.webp)">
+            <div class="wallpaper-info">
+                <div class="font-bold">$10 - $20</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+        
+        <!-- Wallpaper 7 -->
+        <div class="wallpaper-item bg-gray-200" style="background-image: url(beanie-1.webp)">
+            <div class="wallpaper-info">
+                <div class="font-bold">$10 - $20</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+        
+        <!-- Wallpaper 8 -->
+        <div class="wallpaper-item bg-gray-200" style="background-image: url(BIBLE-BUNDLE-2.webp)">
+            <div class="wallpaper-info">
+                <div class="font-bold">$10 - $20</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+        
+        <!-- Wallpaper 9 -->
+        <div class="wallpaper-item bg-gray-200" style="background-image: url(Face-Sock-Mock-Up.webp)">
+            <div class="wallpaper-info">
+                <div class="font-bold">$10 - $20</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+        
+        <!-- Wallpaper 10 -->
+        <div class="wallpaper-item bg-gray-200" style="background-image: url(lp1.webp)">
+            <div class="wallpaper-info">
+                <div class="font-bold">$10 - $20</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+        
+        <!-- Wallpaper 11 -->
+        <div class="wallpaper-item bg-gray-200" style=" background-image: url(GS103-scaled-1.webp)">
+            <div class="wallpaper-info">
+                <div class="font-bold">$10 - $20</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+        
+        <!-- Wallpaper 12 -->
+        <div class="wallpaper-item bg-gray-200" style="background-image: url(GS104-GREATNESS-PATTERN-SHORTSd.webp)">
+            <div class="wallpaper-info">
+                <div class="font-bold">$10 - $20</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+        
+        <!-- Wallpaper 13 -->
+        <div class="wallpaper-item bg-gray-200" style="background-image: url(Face-Tattoos.webp)">
+            <div class="wallpaper-info">
+                <div class="font-bold">$10 - $20</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+        
+        <!-- Wallpaper 14 -->
+        <div class="wallpaper-item bg-gray-200" style="background-image: url(wallet-1.webp)">
+            <div class="wallpaper-info">
+                <div class="font-bold">$10 - $20</div>
+                <button class="mt-2 bg-white text-black px-4 py-1 hover:bg-gray-200 w-full">view product</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer bg-black text-white py-8">
+        <div class="text-center">
+            <h3 class="page text-xl font-bold mb-4">My Official Social Media Channels</h3>
+        </div>
+
+        <div class="last-con">
+            <ul class="flex flex-wrap justify-center gap-4 md:gap-8">
+                <li class="hover:text-gray-300">About The Movement</li>
+                <li class="hover:text-gray-300">Track My order</li>
+                <li class="hover:text-gray-300">FAQ</li>
+                <li class="hover:text-gray-300">Checkout</li>
+                <li class="hover:text-gray-300">Contact Us</li>
+                <li class="hover:text-gray-300">Privacy Policy</li>
+                <li class="hover:text-gray-300">Returns</li>
+                <li class="hover:text-gray-300">T.O.S</li>
+            </ul>
+        </div>
+
+        <p class="tun text-center mt-8 text-gray-400">Copyright 2024 @ - The Real Greatness</p>
+
+        <div class="what fixed bottom-4 right-4 z-50">
+            <a class="rounded-full" href="https://cdn.botpress.cloud/webchat/v2.2/shareable.html?configUrl=https://files.bpcontent.cloud/2025/03/13/11/20250313114824-EQ4MT2GU.json">
+                <img class="w-16 h-16" src="chat-removebg-preview.png" alt="Chat">
+            </a>
+        </div>
+    </div>
+
+    <script>
+        function show(){
+            const slideBar = document.querySelector('.slide-bar');
+            slideBar.style.display = "block";
+        }
+
+        function cancelside(){
+            const slideBar = document.querySelector('.slide-bar');
+            slideBar.style.display = "none";
+        }
+    </script>
+</body>
+</html>

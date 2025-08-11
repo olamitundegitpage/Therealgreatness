@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About The Movement</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .dropdown {
+            display: none;
+            position: absolute;
+            background-color: white;
+            min-width: 200px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+        }
+        li:hover .dropdown {
+            display: block;
+        }
+        .dropdown li {
+            padding: 12px 16px;
+            display: block;
+        }
+        .dropdown li a {
+            color: black;
+        }
+        .dropdown li:hover {
+            background-color: #f1f1f1;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <header class="w-full bg-black text-white">
+        <div class="flex items-center justify-between py-4 px-4 md:px-0">
+            <a href="index.html">
+                <img class="h-[70px] md:ml-[50px]" src="download (6).png" alt="Logo">
+            </a>
+            
+            <div class="scontain hidden md:block">
+                <ul class="flex justify-center space-x-6 py-4">
+                    <li class="tees"><a class="hover:text-gray-300" href="index.html">HOME</a></li>
+                    <li class="Hats"><a class="hover:text-gray-300" href="tees.html">GREATNESS MERCH</a></li>
+                    <li class="Hoodies"><a class="hover:text-gray-300" href="Hoodies.html">APPAREL</a></li>
+                    <li class="Accessories"><a class="hover:text-gray-300" href="Accessories.html">WALLPAPER</a></li>
+                    <li class="Music"><a class="hover:text-gray-300" href="music.html">MUSIC</a></li>
+                    <li class="about"><a class="text-red-500" href="about.html">ABOUT THE MOVEMENT</a></li>
+                    <li class="cart"><a class="hover:text-gray-300" href="cart.html">CART</a></li>
+                    <li class="relative">
+                        <a class="hover:text-gray-300" href="#">HELP</a> 
+                        <ul class="dropdown">
+                            <li><a href="#">Order Tracking</a></li>
+                            <li><a href="#">frequently Asked Questons</a></li>
+                            <li><a href="#">contact</a></li>
+                            <li><a href="#">Return Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Privacy policy</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <div class="flex flex-col md:flex-row gap-8 items-center">
+            <div class="md:w-1/2">
+                <h1 class="text-4xl font-bold mb-8 text-center md:text-left">
+                    Welcome to the <br>
+                    <img src="download (6).png" alt="Greatness Logo" class="mx-auto md:mx-0 my-4 h-20"><br>
+                    Movement
+                </h1>
+                <p class="text-lg leading-relaxed">
+                    Hey it's your boy Greatness! I'm glad to see you have made your way to my website. Due to demand from my people I have created the first t-shirt with our logo on it "Greatness". <br><br>
+
+                    I came up with the Greatness logo myself with all of us in mind. It is an amazing statement for a movement anyone would be proud to be apart of. I am a fan of my fan, so I thank you and I admire y'all for having the courage to go against evil with me on the mission to spread love and positivity. Keep tabs with me on my site. If I am ever banned from a social media, I will update everyone on here. <br><br>
+                    
+                    My mission and goal at this point in my life is to spread love and peace and kindness. We must let our lights shine bright in this world and we the people must come together and stand together. We must lead by example. We all are examples to somebody and somebody is always watching. Together we can make true changes. <br><br>
+                    
+                    Thank you again for being apart of The Greatness Movement. I myself am just the face. The strength comes from the body – the body of this movement is 10 million plus strong and growing every day. I love you all. God loves you all. Jesus Loves you all.
+                    
+                    Stay blessed!<br>
+                    -Greatness
+                </p>
+            </div>
+
+            <div class="md:w-1/2 flex justify-center">
+                <img src="greatness-3-copy-1-674x1024.webp" alt="Greatness" class="h-[700px] w-auto object-cover rounded-lg shadow-xl">
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-black text-white py-8 text-center">
+        <h3 class="text-xl font-bold mb-4">
+            My Official Social Media Channels
+        </h3>
+
+        <div class="last-con mb-6">
+            <ul class="flex flex-wrap justify-center gap-4 md:gap-8">
+                <li class="hover:text-gray-300">About The Movement</li>
+                <li class="hover:text-gray-300">Track My order</li>
+                <li class="hover:text-gray-300">FAQ</li>
+                <li class="hover:text-gray-300">Checkout</li>
+                <li class="hover:text-gray-300">Contact Us</li>
+                <li class="hover:text-gray-300">Privacy Policy</li>
+                <li class="hover:text-gray-300">Returns</li>
+                <li class="hover:text-gray-300">T.O.S</li>
+            </ul>
+        </div>
+
+        <p class="text-gray-400">Copyright 2024 @ - The Real Greatness</p>
+    </footer>
+</body>
+</html>

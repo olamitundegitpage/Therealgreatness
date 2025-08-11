@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - The Real Greatness</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .dropdown {
+            display: none;
+            position: absolute;
+            background-color: white;
+            min-width: 200px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+        }
+        li:hover .dropdown {
+            display: block;
+        }
+        .dropdown li {
+            padding: 12px 16px;
+            display: block;
+        }
+        .dropdown li a {
+            color: black;
+        }
+        .dropdown li:hover {
+            background-color: #f1f1f1;
+        }
+        .slide-bar {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 250px;
+            height: 100%;
+            background-color: white;
+            z-index: 1000;
+            padding: 20px;
+            box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+        }
+        @media (max-width: 768px) {
+            .scontain {
+                display: none;
+            }
+            .first-img {
+                justify-content: space-between;
+            }
+        }
+        @media (min-width: 769px) {
+            .first-img svg {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <header class="w-full bg-black text-white">
+        <div class="first-img flex items-center justify-between py-4 px-4 md:px-0">
+            <a href="index.html">
+                <img class="h-[70px] md:ml-[50px]" src="download (6).png" alt="Logo">
+            </a>
+            
+            <div onclick="show()" class="md:hidden cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24" style="fill: rgb(253, 251, 251);"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"></path></svg>
+            </div>
+        </div>
+
+        <div class="scontain hidden md:block">
+            <ul class="flex justify-center space-x-6 py-4">
+                <li class="tees"><a class="hover:text-gray-300" href="tees.html">Tees</a></li>
+                <li class="Hats"><a class="hover:text-gray-300" href="hats.html">Hats</a></li>
+                <li class="Hoodies"><a class="hover:text-gray-300" href="Hoodies.html">Hoodies</a></li>
+                <li class="Music"><a class="hover:text-gray-300" href="music.html">Music</a></li>
+                <li class="hover:text-gray-300">Sale Items</li>
+                <li class="Youth"><a class="hover:text-gray-300" href="youth.html">Youths</a></li>
+                <li class="Accessories"><a class="hover:text-gray-300" href="Accessories.html">Accessories</a></li>
+                <li class="about"><a class="hover:text-gray-300" href="about.html">About The Movement</a></li>
+                <li class="cart"><a class="hover:text-gray-300" href="cart.html">Cart</a></li>
+                <li class="relative">
+                    <span class="hover:text-gray-300 cursor-pointer">Help</span>
+                    <ul class="dropdown">
+                        <li><a href="#">Order Tracking</a></li>
+                        <li><a href="#">frequently Asked Questons</a></li>
+                        <li><a href="#">contact</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy policy</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="slide-bar">
+        <ul class="space-y-4">
+            <li class="cursor-pointer text-xl" onclick="cancelside()">x</li><br>
+            <li class="Tees"><a class="text-red-500" href="index.html">HOME</a></li>
+            <li class="Hats"><a class="text-black hover:text-gray-600" href="tees.html">GREATNESS MERCH</a></li>
+            <li class="Hoodies"><a class="text-black hover:text-gray-600" href="Hoodies.html">APPAREL</a></li>
+            <li class="Accessories"><a class="text-black hover:text-gray-600" href="Accessories.html">WALLPAPER</a></li>
+            <li class="Music"><a class="text-black hover:text-gray-600" href="music.html">MUSIC</a></li>
+            <li class="about"><a class="text-black hover:text-gray-600" href="about.html">ABOUT THE MOVEMENT</a></li>
+            <li class="cart"><a class="text-black hover:text-gray-600" href="cart.html">CART</a></li>
+            <li class="relative">
+                <a class="text-black hover:text-gray-600" href="#">HELP</a> 
+                <ul class="dropdown">
+                    <li><a href="#">Order Tracking</a></li>
+                    <li><a href="#">frequently Asked Questons</a></li>
+                    <li><a href="#">contact</a></li>
+                    <li><a href="#">Return Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy policy</a></li>
+                </ul>
+            </li>
+        </ul>
+   </div>
+
+    <hr class="border-gray-300">
+    <p class="sec bg-black text-white py-2 text-center">You can place your order directly through the chat icon</p>
+
+    <h1 class="text-3xl font-bold text-center text-red-500 my-5">SHOP</h1>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4 p-4">
+        <!-- Shop Item 1 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-image: url(BLANKET-GREATNESS.webp); background-position: center; background-position: center; background-repeat: no-repeat; background-size: contain;">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 2 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="  background-image: url(fueled-mug-1-768x768.webp); background-position: center; background-repeat: no-repeat; background-size: contain;">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 3 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-image: url(GREATNESS-CINCH-BAG-1-scaled-1.webp); background-position: center; background-size: contain; background-repeat: no-repeat;">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 4 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain; background-image: url(stickers-768x768.webp)">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 5 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain;  background-image: url(beanie-1.webp);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 6 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain;  background-image: url(BIBLE-BUNDLE-2.webp);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 7 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain; background-image: url(Face-Sock-Mock-Up.webp);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 8 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain;  background-image: url(lp1.webp);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 9 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain;  background-image: url(GS103-scaled-1.webp);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 10 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain; background-image: url(GS104-GREATNESS-PATTERN-SHORTSd.webp);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 11 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain; background-image: url(Face-Tattoos.webp);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 12 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain;background-image: url(wallet-1.webp);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 13 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain; background-image: url(lp1.webp);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 14 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size:  contain;   background-image: url(GS_101_SHORTS-scaled-1.webp);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 15 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain;  background-image: url(blessed-hood.webp);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 16 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain;  background-image: url(bundle.webp)">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 17 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain; background-image: url(GH103-GREATNESS-GOLDEN-LION.webp);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 18 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain; background-image: url(GH104-blue.webp);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 19 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain; background-image: url(GH104-pink.webp);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 20 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain; background-image: url(heart-hoodie-back.jpg);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 21 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain; background-image: url(heart-hoodie-back-pink-768x768.webp);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 22 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain; background-image: url(heart-hoodie-back-pink-768x768.webp);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 23 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain;  background-image: url(GC506-SUPER-WAVY.webp);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 24 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain; background-image: url(Greatness_sweatpants-scaled-1.webp);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 25 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain;  background-image: url(GH105.webp);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 26 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain;  background-image: url(wallet-1.webp);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 27 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size: contain; background-image: url(lp1.webp);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+        
+        <!-- Shop Item 28 -->
+        <div class="bg-gray-200 h-64 flex items-end" style="background-position: center; background-repeat: no-repeat; background-size:  contain;   background-image: url(GS_101_SHORTS-scaled-1.webp);">
+            <button class="w-full bg-black text-white py-2 hover:bg-gray-800">view product</button>
+        </div>
+    </div>
+
+    <div class="footer bg-black text-white py-8">
+        <div class="text-center">
+            <h3 class="page text-xl font-bold mb-4">My Official Social Media Channels</h3>
+        </div>
+
+        <div class="last-con">
+            <ul class="flex flex-wrap justify-center gap-4 md:gap-8">
+                <li class="hover:text-gray-300">About The Movement</li>
+                <li class="hover:text-gray-300">Track My order</li>
+                <li class="hover:text-gray-300">FAQ</li>
+                <li class="hover:text-gray-300">Checkout</li>
+                <li class="hover:text-gray-300">Contact Us</li>
+                <li class="hover:text-gray-300">Privacy Policy</li>
+                <li class="hover:text-gray-300">Returns</li>
+                <li class="hover:text-gray-300">T.O.S</li>
+            </ul>
+        </div>
+
+        <p class="tun text-center mt-8 text-gray-400">Copyright 2024 @ - The Real Greatness</p>
+    </div>
+
+    <div class="what fixed bottom-4 right-4 z-50">
+        <a class="rounded-full" href="https://wa.me/message/NYMBABUBG6Q3G1">
+            <img class="w-16 h-16" src="Black-Whatsapp (1).svg" alt="WhatsApp">
+        </a>
+    </div>
+
+    <script>
+        function show(){
+            const slideBar = document.querySelector('.slide-bar');
+            slideBar.style.display = "block";
+        }
+
+        function cancelside(){
+            const slideBar = document.querySelector('.slide-bar');
+            slideBar.style.display = "none";
+        }
+    </script>
+</body>
+</html>
